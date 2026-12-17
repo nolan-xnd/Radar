@@ -53,7 +53,7 @@ constexpr int64_t kMaxReadyLatencyUs = 10000;
 constexpr int kMaxRadarMotionCdeg = 370;
 constexpr int64_t kSonarPeriodUs = 66000;
 constexpr int64_t kEchoTimeoutUs = 32000;
-constexpr float kSoundMmPerUs = 0.343f;
+constexpr float kSoundMmPerUs = 0.348268f;
 constexpr int64_t kLinkTimeoutUs = 2300000;
 }
 
